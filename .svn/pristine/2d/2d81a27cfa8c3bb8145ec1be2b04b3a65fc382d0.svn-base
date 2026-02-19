@@ -1,0 +1,83 @@
+"use client";
+
+import { Container, Group, Box, Text, Anchor, Button } from "@mantine/core";
+import { useRouter } from "next/navigation";
+import { NAV_LINKS, BRAND, COLORS } from "../../constants";
+
+export default function Header() {
+  const router = useRouter();
+  return (
+    <Box
+      component="header"
+      style={{
+        position: "sticky",
+        top: 0,
+        zIndex: 100,
+        backgroundColor: `rgba(139, 21, 56, 0.98)`,
+        backdropFilter: "blur(10px)",
+        borderBottom: "1px solid rgba(255, 255, 255, 0.1)",
+      }}
+    >
+      <Container size="xl" py="md">
+        <Group justify="space-between">
+          {/* Logo */}
+          <Group gap="xs">
+            <Box
+              style={{
+                width: 40,
+                height: 40,
+                borderRadius: "50%",
+                backgroundColor: "#fff",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+              }}
+            >
+              <Text fw={900} size="xl" c={COLORS.primary}>
+                S
+              </Text>
+            </Box>
+            <Text fw={700} size="xl" c="white">
+              {BRAND.name}
+            </Text>
+          </Group>
+
+          {/* Navigation Links */}
+          <Group gap="xl" visibleFrom="md">
+            {NAV_LINKS.map((link) => (
+              <Anchor
+                key={link.href}
+                href={link.href}
+                c="white"
+                underline="never"
+                fw={500}
+              >
+                {link.label}
+              </Anchor>
+            ))}
+          </Group>
+
+          {/* CTA Buttons */}
+          <Group gap="sm">
+            <Button
+              variant="subtle"
+              c="white"
+              size="sm"
+              onClick={() => router.push("/auth/login")}
+            >
+              Login
+            </Button>
+            <Button
+              variant="filled"
+              style={{ backgroundColor: COLORS.accent }}
+              size="sm"
+              onClick={() => router.push("/signup")}
+            >
+              Get Started
+            </Button>
+          </Group>
+        </Group>
+      </Container>
+    </Box>
+  );
+}

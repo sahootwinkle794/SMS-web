@@ -1,0 +1,160 @@
+"use client";
+
+import {
+  Container,
+  Grid,
+  Title,
+  Text,
+  Button,
+  Stack,
+  Group,
+  Box,
+  Badge,
+} from "@mantine/core";
+import { IconChevronRight } from "@tabler/icons-react";
+import { COLORS } from "../../constants";
+
+export default function HeroSection() {
+  return (
+    <Box
+      style={{
+        background: `linear-gradient(135deg, ${COLORS.primary} 0%, ${COLORS.primaryDark} 50%, ${COLORS.primaryDarker} 100%)`,
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      <Container size="xl" py={100}>
+        <Grid gutter={50} align="center">
+          <Grid.Col span={{ base: 12, md: 6 }}>
+            <Stack gap="xl">
+              <Badge
+                size="lg"
+                variant="light"
+                color="pink"
+                style={{ width: "fit-content" }}
+              >
+                Why SMS?
+              </Badge>
+              <Title
+                order={1}
+                size={56}
+                fw={900}
+                c="white"
+                style={{ lineHeight: 1.2 }}
+              >
+                Reinventing Community
+                <br />
+                <Text
+                  component="span"
+                  inherit
+                  style={{
+                    background: "linear-gradient(90deg, #fff 0%, #FFB3C1 100%)",
+                    WebkitBackgroundClip: "text",
+                    WebkitTextFillColor: "transparent",
+                  }}
+                >
+                  Living With The Society
+                  <br />
+                  Management System
+                </Text>
+              </Title>
+              <Text size="lg" c="rgba(255, 255, 255, 0.9)">
+                {
+                  "Streamline your society operations with our comprehensive management platform. From visitor tracking to maintenance requests, we've got you covered."
+                }
+              </Text>
+              <Group gap="md">
+                <Button
+                  size="lg"
+                  style={{ backgroundColor: COLORS.accent }}
+                  rightSection={<IconChevronRight size={20} />}
+                >
+                  Get Started
+                </Button>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  c="white"
+                  style={{ borderColor: "white" }}
+                >
+                  View Demo
+                </Button>
+              </Group>
+            </Stack>
+          </Grid.Col>
+          <Grid.Col span={{ base: 12, md: 6 }}>
+            <Box style={{ position: "relative", textAlign: "center" }}>
+              <Box
+                style={{
+                  width: "100%",
+                  maxWidth: 350,
+                  margin: "0 auto",
+                  background:
+                    "linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%)",
+                  backdropFilter: "blur(10px)",
+                  borderRadius: 40,
+                  padding: 20,
+                  border: "1px solid rgba(255,255,255,0.2)",
+                  boxShadow: "0 20px 60px rgba(0,0,0,0.3)",
+                }}
+              >
+                <Box
+                  style={{
+                    backgroundColor: "#fff",
+                    borderRadius: 30,
+                    padding: 30,
+                    minHeight: 500,
+                  }}
+                >
+                  <Text size="sm" c="dimmed" mb="md">
+                    Pay Your Bills
+                  </Text>
+                  <Box
+                    style={{
+                      backgroundColor: COLORS.lightBg,
+                      borderRadius: 20,
+                      padding: 40,
+                      marginBottom: 20,
+                    }}
+                  >
+                    <Box
+                      style={{
+                        width: "100%",
+                        height: 200,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                      }}
+                    >
+                      <Text c="dimmed" size="sm" ta="center">
+                        Bill Payment Illustration
+                      </Text>
+                    </Box>
+                  </Box>
+                  <Button
+                    fullWidth
+                    size="lg"
+                    style={{ backgroundColor: COLORS.accent, borderRadius: 15 }}
+                  >
+                    Pay Now
+                  </Button>
+                </Box>
+              </Box>
+            </Box>
+          </Grid.Col>
+        </Grid>
+      </Container>
+      {/* Decorative buildings illustration */}
+      <Box
+        style={{
+          position: "absolute",
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: 100,
+          opacity: 0.3,
+        }}
+      />
+    </Box>
+  );
+}

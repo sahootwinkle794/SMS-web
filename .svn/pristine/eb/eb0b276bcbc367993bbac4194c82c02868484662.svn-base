@@ -1,0 +1,6 @@
+NEXT_PUBLIC_API_URL="https://portal.silicontechlab.com/api/baseapp"
+
+NEXT_APP_PROJECT_ENV="UAT"
+NEXT_APP_STRIPE_KEY="localKey"
+NEXT_APP_VERSION="1.0"
+NEXT_APP_LANGUAGE="en" 

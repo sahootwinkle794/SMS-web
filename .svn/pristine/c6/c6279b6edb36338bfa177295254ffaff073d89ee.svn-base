@@ -1,0 +1,30 @@
+Proxy + Node JS Most Required
+
+
+
+Step 1
+Go to -> C:\xampp\apache\conf\httpd.conf
+
+Enable these lines
+LoadModule proxy_module modules/mod_proxy.so
+LoadModule proxy_http_module modules/mod_proxy_http.so
+LoadModule proxy_html_module modules/mod_proxy_html.so
+
+Step 2
+Add this below 
+
+<VirtualHost *:8080>
+    ServerName localhost
+    DocumentRoot "C:/xampp/htdocs"
+
+    # Proxy Pass
+    ProxyPreserveHost On
+    ProxyPass /sms http://localhost:3000/sms
+    ProxyPassReverse /sms http://localhost:3000/sms
+
+    <Directory "C:/xampp/htdocs">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>

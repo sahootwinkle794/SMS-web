@@ -1,0 +1,25 @@
+.header,
+.hero,
+.feature,
+.service,
+.high,
+.faqs,
+.contacts {
+    /* float: left; */
+    width: 100%;
+}
+
+.header {
+    position: absolute !important;
+    top: 0;
+    background: transparent !important;
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background-image: url('../assets/img/hero.png');
+    background-position: top center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
