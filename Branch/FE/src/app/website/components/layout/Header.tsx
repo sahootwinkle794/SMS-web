@@ -3,8 +3,8 @@
 import { Container, Group, Box, Text, Anchor, Button } from "@mantine/core";
 import { useRouter } from "next/navigation";
 import { NAV_LINKS, BRAND, COLORS } from "../../constants";
-import downloadImg from "../../assets/img/download.svg";
-import loginImg from "../../assets/img/login.svg";
+import {downloadImg} from "../../assets/utils/images";
+import {loginImg} from "../../assets/utils/images";
 
 export default function Header() {
   const router = useRouter();

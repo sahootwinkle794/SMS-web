@@ -14,7 +14,7 @@ import {
 } from "@mantine/core";
 import { IconChevronRight } from "@tabler/icons-react";
 import { COLORS } from "../../constants";
-import mobileImg from "../../assets/img/mobile.png";
+import {mobileImg} from "../../assets/utils/images";
 import { Righteous } from "next/font/google";
 
 export default function HeroSection() {
@@ -81,7 +81,7 @@ export default function HeroSection() {
               <Box
                 style={{
                   width: "100%",
-                  maxWidth: 350,
+                  maxWidth: 246,
                   margin: "0 auto",
                   marginRight: "0",
                   borderRadius: 40,

@@ -15,7 +15,7 @@ export const COLORS = {
   primaryDark: '#6B1129',
   primaryDarker: '#4A0B1C',
   accent: '#E63946',
-  lightBg: '#FFF5F7',
+  lightBg: '#FFF6F2',
   pinkAccent: '#FFE4E9',
   pinkLight: '#FFB3C1',
 } as const;

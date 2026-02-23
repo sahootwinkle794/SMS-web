@@ -9,17 +9,29 @@
     width: 100%;
 }
 
+/* header section start  */
 .header {
     position: absolute !important;
     top: 0;
     background: transparent !important;
 }
-
-.hero {
+/* header section end  */
+/* hero section start  */
+.hero { 
     position: relative;
-    min-height: 100vh;
+    min-height: 100vh;    
     background-image: url('../assets/img/hero.png');
     background-position: top center;
     background-size: contain;
     background-repeat: no-repeat;
 }
+/* hero section end  */
+/* features section start  */
+.feature{
+    border-top-left-radius: 66.67px;
+    border-top-right-radius: 66.67px;
+}
+.feature-title{
+    color: #C33923;
+}
+/* features section end  */
