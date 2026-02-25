@@ -14,7 +14,7 @@ import {
 } from "@mantine/core";
 import { IconChevronRight } from "@tabler/icons-react";
 import { COLORS } from "../../constants";
-import {mobileImg} from "../../assets/utils/images";
+import { mobileImg } from "../../assets/utils/images";
 import { Righteous } from "next/font/google";
 
 export default function HeroSection() {
@@ -31,21 +31,22 @@ export default function HeroSection() {
             <Stack gap="xl">
               <Title
                 order={1}
-                size={56}
+                size={46}
                 fw={100}
                 c="white"
                 style={{ lineHeight: 1.2 }}
+                className="hero-text"
               >
                 Reinventing Community
                 <br />
                 <Text
-                  fw={900}
+                  className="hero-text"
+                  fw={600}
                   component="span"
                   inherit
                   style={{
                     background: "linear-gradient(90deg, #fff 0%, #FFB3C1 100%)",
                     WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
                   }}
                 >
                   Living With The Society
@@ -56,16 +57,17 @@ export default function HeroSection() {
 
               <Group gap="md">
                 <Button
+                  className="hero-btn"
                   size="lg"
                   radius="sm"
                   variant="gradient"
-                  gradient={{ from: "#FF7853", to: "#FF2C36", deg: 135 }}
-                  
+                  gradient={{ from: "#FF7853", to: "#FC2631", deg: 180 }}
                 >
                   Get A Demo
                 </Button>
-              
+
                 <Button
+                  className="hero-btn"
                   size="lg"
                   variant="outline"
                   c="white"
@@ -107,12 +109,3 @@ export default function HeroSection() {
     </Box>
   );
 }
-
-
-
-
-
-
-
-
-

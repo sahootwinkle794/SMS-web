@@ -77,6 +77,7 @@ export default function Header() {
                 <img src={downloadImg.src} width={18} height={18} alt="icon" />
               }
               onClick={() => router.push("/signup")}
+              className="btn-text"
             >
               Download App
             </Button>
@@ -89,6 +90,7 @@ export default function Header() {
                 <img src={loginImg.src} width={18} height={18} alt="icon" />
               }
               onClick={() => router.push("/auth/login")}
+              className="btn-text"
             >
               Login
             </Button>
